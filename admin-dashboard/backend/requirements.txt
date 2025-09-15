@@ -1,0 +1,38 @@
+# 软考助手智能处理系统 - 后端依赖
+
+# Web框架
+fastapi
+uvicorn[standard]
+
+# 数据验证和序列化
+pydantic
+pydantic-settings
+
+# HTTP客户端
+httpx
+
+# PDF处理 (简化版本，避免编译问题)
+Pillow
+
+# 计算和数据处理
+numpy
+
+# 数据库
+sqlalchemy
+redis
+
+# 日志
+structlog
+
+# 环境变量管理
+python-dotenv
+
+# 测试
+pytest
+pytest-asyncio
+
+# 性能监控
+psutil
+
+# JSON处理
+orjson
